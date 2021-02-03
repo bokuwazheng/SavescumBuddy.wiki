@@ -1,3 +1,4 @@
+```sql
 CREATE TABLE "Backup" (
 	"Id"	INTEGER NOT NULL UNIQUE,
 	"GameId"	INTEGER NOT NULL,
@@ -77,3 +78,4 @@ BEFORE DELETE ON Game
 BEGIN
 DELETE FROM Backup WHERE GameId = OLD.Id;
 END;
+```
