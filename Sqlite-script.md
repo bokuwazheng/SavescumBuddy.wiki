@@ -49,7 +49,7 @@ ON Settings
 BEGIN
 SELECT
 	CASE
-		WHEN (SELECT COUNT(*) FROM Settings) IS NOT NULL THEN
+		WHEN (SELECT COUNT() FROM Settings) IS NOT 0 THEN
 			RAISE (ABORT, 'Only one record allowed in Settings table')
 	END;
 END;
